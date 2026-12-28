@@ -1,6 +1,6 @@
 Package: com.0utlier.iconswipe
 Name: IconSwipe
-Version: 0.2.0
+Version: 0.3.0
 Architecture: iphoneos-arm64
 Description: Swipe up, down, left or right on a Home Screen app icon to run RemoteCompanion actions.
 Maintainer: 0utlier
@@ -10,3 +10,4 @@ Depends: mobilesubstrate, preferenceloader, com.saihgupr.remotecompanion (>= 4.5
 Conflicts: com.0utlier.iconswipe15
 Replaces: com.0utlier.iconswipe15
 Provides: com.0utlier.iconswipe15
+Icon: file:///var/jb/Library/IconSwipe/icon.png

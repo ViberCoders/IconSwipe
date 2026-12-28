@@ -6,8 +6,10 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = IconSwipe
+TWEAK_NAME = IconSwipe IconSwipeRC
 IconSwipe_FILES = Tweak.x
+IconSwipeRC_FILES = RCIcons.x
+IconSwipeRC_CFLAGS = -fobjc-arc
 IconSwipe_CFLAGS = -fobjc-arc
 IconSwipe_FRAMEWORKS = UIKit
 

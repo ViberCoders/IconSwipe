@@ -1,5 +1,7 @@
 # IconSwipe
 
+<img src="layout/Library/IconSwipe/icon.png" width="128" alt="IconSwipe icon">
+
 Swipe up, down, left or right on a Home Screen app icon to run RemoteCompanion actions.
 A swipe set for one app replaces the Any App swipe in that direction.
 
