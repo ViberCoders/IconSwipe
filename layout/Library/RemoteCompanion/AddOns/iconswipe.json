@@ -1,0 +1,56 @@
+{
+  "api": 1,
+  "id": "iconswipe",
+  "name": "Icon Swipes",
+  "icon": "hand.draw",
+  "actions": [
+    {
+      "command": "settings",
+      "name": "Open IconSwipe Settings",
+      "icon": "gear",
+      "run": [
+        {
+          "url": "prefs:root=IconSwipe"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "notify": "com.0utlier.iconswipe/up",
+      "trigger": {
+        "id": "up",
+        "name": "Any App Swipe Up",
+        "icon": "arrow.up",
+        "states": false
+      }
+    },
+    {
+      "notify": "com.0utlier.iconswipe/down",
+      "trigger": {
+        "id": "down",
+        "name": "Any App Swipe Down",
+        "icon": "arrow.down",
+        "states": false
+      }
+    },
+    {
+      "notify": "com.0utlier.iconswipe/left",
+      "trigger": {
+        "id": "left",
+        "name": "Any App Swipe Left",
+        "icon": "arrow.left",
+        "states": false
+      }
+    },
+    {
+      "notify": "com.0utlier.iconswipe/right",
+      "trigger": {
+        "id": "right",
+        "name": "Any App Swipe Right",
+        "icon": "arrow.right",
+        "states": false
+      }
+    }
+  ]
+}
